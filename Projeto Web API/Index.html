@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecurePass - Avaliador de Segurança de Senhas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="title">SecurePass</h1>
+            <p class="subtitle">Avaliador de Segurança de Senhas</p>
+        </header>
+
+        <main class="main-content">
+            <div class="password-section">
+                <div class="input-container">
+                    <input 
+                        type="password" 
+                        id="passwordInput" 
+                        class="password-input" 
+                        placeholder="Digite sua senha aqui"
+                        autocomplete="off"
+                    >
+                    <button type="button" id="togglePassword" class="toggle-password">
+                        👁️
+                    </button>
+                </div>
+
+                <div class="strength-indicator">
+                    <div class="strength-bar">
+                        <div id="strengthProgress" class="strength-progress"></div>
+                    </div>
+                    <div id="strengthText" class="strength-text">
+                        Digite uma senha para avaliar sua força
+                    </div>
+                </div>
+
+                <div id="feedbackSection" class="feedback-section">
+                    <h3 class="feedback-title">Recomendações:</h3>
+                    <ul id="feedbackList" class="feedback-list">
+                        <!-- Recomendações serão inseridas dinamicamente aqui -->
+                    </ul>
+                </div>
+
+                <div id="securityAlert" class="security-alert hidden">
+                    <div class="alert-icon">⚠️</div>
+                    <div class="alert-text">
+                        <strong>Atenção!</strong> Esta senha foi encontrada em vazamentos de dados. 
+                        Recomendamos alterá-la imediatamente.
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <h3>Como criar uma senha segura:</h3>
+                <ul class="tips-list">
+                    <li>Use pelo menos 12 caracteres</li>
+                    <li>Inclua letras maiúsculas e minúsculas</li>
+                    <li>Adicione números e símbolos especiais</li>
+                    <li>Evite sequências óbvias (123, abc)</li>
+                    <li>Não use informações pessoais</li>
+                    <li>Use uma senha única para cada conta</li>
+                </ul>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 SecurePass - Desenvolvido por Álvaro Martinelii</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
